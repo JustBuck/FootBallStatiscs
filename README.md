@@ -32,6 +32,30 @@ O repositório segue um fluxo colaborativo dividido em branches individuais para
 
 ---
 
+## Executar e testar a API localmente
+
+Na raiz do projeto, com Java 21 e Maven instalados, executa os testes,
+gera o JAR e arranca a aplicação.
+
+```powershell
+mvn -B clean verify
+java -jar target/football-stats-api-0.1.0-SNAPSHOT.jar
+```
+
+Com a aplicação em execução, abre outro terminal e faz o pedido.
+
+```powershell
+curl.exe -i http://localhost:8080/api/stats
+```
+
+O endpoint devolve HTTP 200 e o seguinte JSON para quatro jogos de exemplo
+guardados em memória. Cada vitória vale 3 pontos, cada empate vale 1 e cada
+derrota vale 0.
+
+```json
+{"wins":2,"draws":1,"losses":1,"points":7}
+```
+
 ## Profiling local com Java Flight Recorder
 
 Na raiz do projeto, com Java 21 e Maven instalados, gera o JAR e arranca
