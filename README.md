@@ -103,6 +103,12 @@ que devolve o estado HTTP e os dados esperados.
 As alterações à main entram por pull request. O ruleset Protect Main
 exige que o check Build and Test passe antes do merge. Esse check
 executa o build e os testes com Maven e a análise estática com LiquidJava. 
+
+## Como testar e reproduzir o projeto pela pasta ZIP
+1. **Descompactar o ZIP** extrai o ficheiro'.zip' para uma pasta nova no teu computador
+2. **Abrir o terminal** Vai através da linha de comandos até à pasta onde se encontra o 'pom.xml'
+3. **Executar a verificação do maven** Corre o seguinte comando para compilar o código, executar os testes unitários e validar as anotações do LiquidJava : mvn -B clean verify 
+4. **Resultado esperado** Deverá aparecer a mensagem de sucesso **'BUILD SUCESS'**, confirmando que todo o fluxo e restrições estáticas estão operacionais
   
 
 
