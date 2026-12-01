@@ -4,6 +4,8 @@ import java.util.List;
 
 import org.springframework.stereotype.Service;
 
+import liquidjava.specification.Refinement;
+
 @Service
 public class StatsService {
     private static final List<MatchResult> SAMPLE_RESULTS = List.of(
@@ -17,8 +19,11 @@ public class StatsService {
     }
 
     TeamStats calculate(List<MatchResult> results) {
+        @Refinement("_ >= 0")
         int wins = 0;
+        @Refinement("_ >= 0")
         int draws = 0;
+        @Refinement("_ >= 0")
         int losses = 0;
 
         for (MatchResult result : results) {
@@ -31,7 +36,13 @@ public class StatsService {
             }
         }
 
-        return new TeamStats(wins, draws, losses, wins * 3 + draws);
+        int points = calculatePoints(wins, draws);
+        return new TeamStats(wins, draws, losses, points);
+    }
+
+    @Refinement("_ == 3 * wins + draws")
+    private static int calculatePoints(@Refinement("_ >= 0") int wins, @Refinement("_ >= 0") int draws) {
+        return 3 * wins + draws;
     }
 
     record MatchResult(int goalsFor, int goalsAgainst) {
