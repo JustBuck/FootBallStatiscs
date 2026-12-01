@@ -23,4 +23,11 @@ Estes ficheiros contêm uma API de estatísticas de futebol e um template de har
 - Atualiza o 'README.md' quando mudares os passos de configuração, execução ou validação.
 - Mantém as chaves da API em variáveis de ambiente e os ficheiros '.env' e '*.jfr' fora do Git.
 
+## Validação com Docker
+
+A validação com Docker é manual e feita pelo utilizador na VM Ubuntu.
+Quando uma alteração precisar dessa validação, indica no resumo o que
+deve ser testado e remete para os comandos no `README.md`.
+Executa comandos Docker apenas se o utilizador o pedir explicitamente.
+
 Atualiza-me sempre antes de qualquer pull request ou alterações criticas e pede a minha aprovação. 
