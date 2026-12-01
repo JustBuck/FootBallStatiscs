@@ -17,3 +17,10 @@ Estes ficheiros contêm uma API de estatísticas de futebol e um template de har
 - Usa dados de testes locais para que oos testes sejam executáveis sem credenciais nem acesso à API externa de futebol.
 - Tem em conta os contratos '@Refinement' ao alterar alguma lógica que estes verificam.
 - Altera sempre e apenas os ficheiros necessários para resolver a tarefa e segue um fluxo de pull requests para o 'main'.
+
+#Validação 
+- corre 'mvn -B clean verify' na pasta onde esta o pom.xml para validar o build e os testes
+-corre 'pre-commit run -all-files'
+-sempre que usares '@Refinement', tens de correr a verificação do LiquidJava, seguindo os passos que estão no ficheiro '.github/workflows/maven.yml'
+-Se houver alteração no DockerFile ou no empacotamento, verifica se a imagem é construida com 'docker build -t football-stats-api .'
+-Indica no resumo final os comandos que executaste e os resultados
