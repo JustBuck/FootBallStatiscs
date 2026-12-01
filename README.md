@@ -97,6 +97,12 @@ docker run --rm -p 8080:8080 football-stats-api
 
 Faz um pedido a um endpoint da API em `http://localhost:8080` e confirma
 que devolve o estado HTTP e os dados esperados.
+
+## Proteção da branch main
+
+As alterações à main entram por pull request. O ruleset Protect Main
+exige que o check Build and Test passe antes do merge. Esse check
+executa o build e os testes com Maven e a análise estática com LiquidJava. 
   
 
 

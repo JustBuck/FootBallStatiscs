@@ -17,6 +17,14 @@ Estes ficheiros contêm uma API de estatísticas de futebol e um template de har
 - Tem em conta os contratos '@Refinement' ao alterar alguma lógica que estes verificam.
 - Altera sempre e apenas os ficheiros necessários para resolver a tarefa e segue um fluxo de pull requests para o 'main'.
 
+<<<<<<< HEAD
+#Validação 
+- corre 'mvn -B clean verify' na pasta onde esta o pom.xml para validar o build e os testes
+-corre 'pre-commit run -all-files'
+-sempre que usares '@Refinement', tens de correr a verificação do LiquidJava, seguindo os passos que estão no ficheiro '.github/workflows/maven.yml'
+-Se houver alteração no DockerFile ou no empacotamento, verifica se a imagem é construida com 'docker build -t football-stats-api .'
+-Indica no resumo final os comandos que executaste e os resultados
+=======
 #Diagnóstico de Desempenho e documentação 
 
 - Se a tarefa envolver desempenho, usa o built-in do java, Java Flight Recorder para analisar a aplicação. Compara os resultados com a mesma carga e os mesmos dados antes e depois das alterações, sempre com o objetivo de otimizar o desempenho do código.
@@ -31,3 +39,4 @@ deve ser testado e remete para os comandos no `README.md`.
 Executa comandos Docker apenas se o utilizador o pedir explicitamente.
 
 Atualiza-me sempre antes de qualquer pull request ou alterações criticas e pede a minha aprovação. 
+>>>>>>> main
