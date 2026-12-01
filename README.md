@@ -29,7 +29,7 @@ Este projeto é desenvolvido com o auxílio de agentes de Inteligência Artifici
 
 ---
 
-##Limitações
+## Limitações
 - Docker não é executado automaticamente, sendo necessário testes manuais.
 
 ---
@@ -41,6 +41,8 @@ O repositório segue um fluxo colaborativo dividido em branches individuais para
 * `main` — Código estável, testado e verificado pelo LiquidJava.
 * `fc65647` — Branch de desenvolvimento (Ricardo Ferreira).
 * `fc65668` — Branch de desenvolvimento (Tomás Martins).
+* `docker-correction` — Branch de correção (teste).
+* `codex/football-stats-api` — Branch de desenvolvimento (Codex).
 
 > **Regra:** Nenhuma alteração entra na `main` sem passar pelos testes unitários (`mvn test`) e pela verificação estática.
 
@@ -88,7 +90,7 @@ com `Ctrl+C` para guardar a gravação e abre `football.jfr` no JDK Mission Cont
 Noutra máquina com Docker, clona o repositório, seleciona a branch que queres
 testar e corre estes comandos na raiz do projeto:
 
-```powershell
+```bash
 docker build -t football-stats-api .
 docker run --rm -p 8080:8080 football-stats-api
 ```
