@@ -18,6 +18,20 @@ Este projeto é desenvolvido com o auxílio de agentes de Inteligência Artifici
 * **Profiling:** Java Flight Recorder (Built-in)
 * **Desenvolvimento Assistido por IA:** Codex (`AGENTS.md`)
 
+**o que faz:** Quando recebe GET /api/stats, o StatsController chama o StatsService, que calcula as estatísticas a partir dos resultados que estão em memória e devolve um TeamStats. A framework do Sping Boot converte esse objeto num JSON na resposta.
+
+---
+
+## Razão de utilização
+- Docker, Estamos mais familiarizados com o docker, além de ser muito prático e rápido de utilização individual.
+- LiquidJava, Dado na aula, perfeito para testes estásticos de código java
+- Java Flight Recorder, Built-In do java mais fácil para uso direto, uma vez que é demandado a IA o uso para verificação de desempenho, assim não é necessário mais dependências no pom.xml, nem instalações.
+
+---
+
+##Limitações
+- Docker não é executado automaticamente, sendo necessário testes manuais.
+
 ---
 
 ## Estrutura de Branches (Git Workflow)
